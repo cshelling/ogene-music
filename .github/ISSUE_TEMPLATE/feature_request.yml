@@ -1,0 +1,41 @@
+name: Feature Request / Voicing & DAP Feedback
+description: Suggest a feature, DAP/DAC integration improvement, or Sound Lab refinement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea for **Ogene Music**, a DAP/USB-C DAC compatibility request, or listener feedback on **Ogene Engine `0.1beta1`** voicings? Share it below.
+
+  - type: input
+    id: device_setup
+    attributes:
+      label: Listening Setup (Optional)
+      description: DAP / phone, DAC, and IEMs or headphones you listen with
+      placeholder: "e.g. Sony NW-WM1AM3 (4.4mm Balanced), Android 16 phone + USB-C dongle"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Feature Area
+      options:
+        - Ogene Engine Voicings & Sound Lab
+        - 24-Band Orfanidis PEQ / AutoEQ / Squig.link
+        - Walkman / DAP / USB-C DAC Output
+        - Home Listening Deck, Library & Playlists
+        - Now Playing, Synced Lyrics & Themes
+        - Format / Tag / CUE Support
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal & Listening Use Case
+      description: Describe what you would like to see and how it helps in daily listening
+    validations:
+      required: true

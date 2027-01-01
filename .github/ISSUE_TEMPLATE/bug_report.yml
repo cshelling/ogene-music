@@ -1,0 +1,87 @@
+name: Bug / Hardware Compatibility Report
+description: Report a playback, DAC/Walkman output, library, or UI issue in Ogene Music
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing **Ogene Music**! Sharing your device model, output route, and audio format helps reproduce hardware-specific issues quickly.
+
+  - type: input
+    id: app_version
+    attributes:
+      label: App Version
+      description: Installed Ogene Music version (check Studio -> About Me & Support)
+      placeholder: "0.1beta1"
+      value: "0.1beta1"
+    validations:
+      required: true
+
+  - type: input
+    id: device_model
+    attributes:
+      label: Device Model & USB-C DAC (if external)
+      description: DAP or phone model, plus any attached USB-C DAC / dongle
+      placeholder: "e.g. Sony Walkman NW-WM1AM3, Galaxy S25 + USB-C DAC, FiiO M23"
+    validations:
+      required: true
+
+  - type: input
+    id: android_version
+    attributes:
+      label: Android Version
+      placeholder: "e.g. Android 16, Android 14, Android 12"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: output_route
+    attributes:
+      label: Active Audio Output Route
+      options:
+        - 4.4mm Balanced
+        - 3.5mm SE
+        - USB-C DAC (Tier-1 Bit-Perfect)
+        - USB-C DAC (Standard / Shared)
+        - Bluetooth (LDAC / aptX / AAC)
+        - Internal Speaker
+    validations:
+      required: true
+
+  - type: input
+    id: audio_format
+    attributes:
+      label: Audio Format, Bit Depth & Sample Rate
+      description: Format of the track being played (if applicable)
+      placeholder: "e.g. FLAC 24-bit / 96 kHz, DSD64 (.dsf), WavPack (.wv), 16/44.1 FLAC + .cue"
+    validations:
+      required: false
+
+  - type: input
+    id: active_voicing
+    attributes:
+      label: Active Voicing / PEQ State
+      placeholder: "e.g. Pure Bit-Perfect, Ogene Signature, Frontal Holographic 3D, Custom Studio"
+    validations:
+      required: false
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: Clear steps to trigger the issue
+      placeholder: |
+        1. Connect 4.4mm Balanced headphones...
+        2. Open album from microSDXC...
+        3. Tap...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected_vs_actual
+    attributes:
+      label: Expected vs. Actual Behavior
+      description: What should have happened, and what happened instead?
+    validations:
+      required: true

@@ -1,0 +1,40 @@
+Ogene Music — End-User Binary Distribution License
+Copyright (c) 2026-2027 @MrChidube. All rights reserved.
+
+Creator: @MrChidube (https://x.com/MrChidube)
+Support: https://buymeacoffee.com/cshelling
+
+1. Grant of Personal Use License
+Subject to the terms of this License, @MrChidube grants you a personal,
+non-exclusive, non-transferable, revocable, royalty-free license to download,
+install, and use unmodified official release binaries of Ogene Music
+(com.ogenemusic.player) on compatible Android devices that you own or control
+for personal listening use.
+
+2. Proprietary Rights & Restrictions
+Ogene Music, the Ogene Engine DSP architecture and voicing curves, the Walkman
+per-port profile system, and the Ogene Music brand identity and user interface
+design are proprietary original works of @MrChidube. Except as expressly
+permitted by applicable law or by the licenses governing bundled third-party
+open-source libraries listed in THIRD_PARTY_NOTICES.md, you may not:
+  (a) redistribute, mirror for commercial sale, sublicense, rent, or sell
+      Ogene Music binaries;
+  (b) modify, patch, repackage, re-sign, rebrand, or strip digital signatures,
+      creator attributions, or support links from Ogene Music binaries; or
+  (c) decompile, disassemble, or reverse-engineer Ogene Music or extract its
+      proprietary DSP voicing parameters.
+
+3. Independent Hardware Compatibility Notice
+Ogene Music is an independent software product and is not affiliated with,
+endorsed by, or sponsored by Sony Group Corporation (Sony, Walkman, NW-WM1AM3).
+All third-party product names and trademarks remain the property of their
+respective owners and are referenced solely for hardware compatibility.
+
+4. Disclaimer of Warranty & Limitation of Liability
+OGENE MUSIC IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. ALWAYS VERIFY HEADPHONE
+AND AMPLIFIER VOLUME LEVELS BEFORE STARTING PLAYBACK. IN NO EVENT SHALL THE
+CREATOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT
+OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
